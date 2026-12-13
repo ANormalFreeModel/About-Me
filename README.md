@@ -60,7 +60,7 @@ Studying **assembly-to-C conversions** for [pret](https://github.com/pret/pokere
 
 ## Projects
 
-- **Classic-US** — Owner of a fan-made game that reached a peak concurrent user count of **50k**.  
+- **Classic-US** — Co-Owner of a fan-made game that reached a peak concurrent user count of **50k**.  
   https://realauad.com
 - **nop** — Owner of a binary reversing and debugging tool.  
   https://nop.ong
